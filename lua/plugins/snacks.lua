@@ -6,7 +6,7 @@ return {
     bigfile = {
       enabled = true,
       notify = true,
-      size = 50 * 1024 * 1024,
+      size = 200 * 1024 * 1024,
       line_length = 2000,
 
       ---@param ctx {buf: number, ft: string}
