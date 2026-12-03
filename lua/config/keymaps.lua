@@ -37,13 +37,3 @@ vim.keymap.set(
   ":CodeCompanionCLI<CR>",
   { noremap = true, silent = true, desc = "open Code Companion CLI" }
 )
-
--- Flogg
-vim.keymap.set(
-  "n",
-  "<leader>bf",
-  ":Flogg<CR>",
-  { noremap = true, silent = true, desc = "Open flogg buffer" }
-)
-
-
