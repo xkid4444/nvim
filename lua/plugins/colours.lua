@@ -34,11 +34,13 @@ return {
 
         -- NOTE: This function nullifies the `highlights` option
         overrides = function(colors)
-            return {
-              -- Python variables
-              ["@variable.member.python"] = { fg = "#ffcfff"},
-              ["@constant.python"] = { fg = "#ffcfff"},
-            }
+          return {
+            -- Python variables
+            ["@variable.member.python"] = { fg = "#ffc8ff" },
+            ["@constant.python"] = { fg = "#ffc8ff" },
+            ["@string.documentation.python"] = { fg = String },
+            ["@variable.parameter.python"] = { fg = "#ffff7f" },
+          }
         end,
       })
       require("cyberdream").load()
