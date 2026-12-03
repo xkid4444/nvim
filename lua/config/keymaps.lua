@@ -12,14 +12,34 @@
 -- vim.keymap.set("n", "<C-a>", "gg<S-v>G")
 
 -- ## next buffer
-vim.keymap.set("n", "<Tab>", ":BufferLineCycleNext<CR>", { noremap = true, silent = true, desc = "Next Tab" })
+vim.keymap.set(
+  "n",
+  "<Tab>",
+  ":BufferLineCycleNext<CR>",
+  { noremap = true, silent = true, desc = "Next buffer" }
+)
 -- ## prev buffer
-vim.keymap.set("n", "<S-Tab>", ":BufferLineCyclePrev<CR>", { noremap = true, silent = true, desc = "Prev Tab" })
+vim.keymap.set(
+  "n",
+  "<S-Tab>",
+  ":BufferLineCyclePrev<CR>",
+  { noremap = true, silent = true, desc = "Prev buffer" }
+)
 
 -- ## move buffer next
-vim.keymap.set("n", "<A-]>", ":BufferLineMoveNext<CR>", { noremap = true, silent = true, desc = "Move tab next" })
+vim.keymap.set(
+  "n",
+  "<A-]>",
+  ":BufferLineMoveNext<CR>",
+  { noremap = true, silent = true, desc = "Move buffer next" }
+)
 -- ## move buffer back
-vim.keymap.set("n", "<A-[>", ":BufferLineMovePrev<CR>", { noremap = true, silent = true, desc = "Move tab back" })
+vim.keymap.set(
+  "n",
+  "<A-[>",
+  ":BufferLineMovePrev<CR>",
+  { noremap = true, silent = true, desc = "Move buffer back" }
+)
 
 -- ## quick reload
 vim.keymap.set(
