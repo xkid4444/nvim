@@ -29,7 +29,7 @@ return {
       set({ "n", "x" }, "<C-e>", function()
         mc.matchSkipCursor(1)
       end)
-      set({ "n", "x" }, "<C-a>", mc.matchAllAddCursors)
+      set({ "n", "x" }, "<C-c>", mc.matchAllAddCursors)
 
       -- set({ "n", "x" }, "<leader>n", function()
       --   mc.matchAddCursor(1)
